@@ -1,0 +1,84 @@
+// out:false
+/* 基础变量定义 */
+@base-font-family: '微软雅黑', sans-serif;
+@base-text-color: #333;
+
+/* 去除常见浏览器默认样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 设置网页统一字体 */
+body {
+  font-family: @base-font-family;
+  color: @base-text-color;
+}
+
+/* 去除列表默认样式 */
+ul, ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* 重置斜体样式 */
+em, i {
+  font-style: normal;
+}
+
+/* 链接样式 */
+a {
+  text-decoration: none;
+  color: @base-text-color;
+
+  // 可扩展的链接状态
+  // &:hover {
+  //   // 可在这里添加悬停效果
+  // }
+
+  // &:active {
+  //   // 可在这里添加激活效果
+  // }
+}
+
+/* 去除所有字体加粗效果 */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: normal;
+
+  // 可在此处设置标题层级的字号
+  // h1 { font-size: 2em; }
+  // h2 { font-size: 1.5em; }
+  // 等等...
+}
+
+/* 可选的通用工具类 */
+// 清除浮动
+.clearfix {
+  &::after {
+    content: '';
+    display: table;
+    clear: both;
+  }
+}
+
+// 文本截断
+.text-ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+// 多行文本截断
+.text-clamp(@lines: 2) {
+  display: -webkit-box;
+  -webkit-line-clamp: @lines;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+// 响应式隐藏
+// .hidden-xs, .hidden-sm, .hidden-md, .hidden-lg {
+//   // 可在媒体查询中定义显示/隐藏行为
+// }

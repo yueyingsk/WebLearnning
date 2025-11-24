@@ -1,0 +1,199 @@
+/* 版心 */
+.wrapper{
+    width: 1240px;
+    margin: 0 auto;
+}
+.shortcut{
+    height: 52px;
+    background-color: #333;
+}
+.shortcut .wrapper{
+    height: 52px;
+    display: flex;
+    justify-content: flex-end;
+}
+.shortcut ul{
+    display: flex;
+    line-height: 52px;
+}
+.shortcut ul a{
+    padding: 0 15px;
+    border-right: 1px solid #999;
+    font-size: 14px;
+    color: #fff;
+}
+.shortcut ul li:last-child a{
+    border-right: none;
+}
+.shortcut li .login{
+    color: #5eb69c;
+}
+/* 头部 */
+.header{
+    display: flex;
+    height: 88px;
+    margin-top: 22px;
+    margin-bottom: 22px;
+}
+.logo{
+    width: 200px;
+    height: 88px;
+    margin-right: 40px;
+    background-color: #5eb69c;
+}
+.logo a{
+    display: block;
+    width: 200px;
+    height: 88px;
+    background-image: url(../images/logo_1.png);
+    background-size: 100% 100%;
+}
+/* 导航 */
+.nav{
+    margin-right: 28px;
+    margin-top: 33px;
+}
+.nav ul{
+    display: flex;
+}
+.nav ul li{
+    margin-right: 47px;
+}
+.nav ul li a{
+    padding-bottom: 10px;
+}
+.nav ul li a:hover{
+    border-bottom: 2px solid #5eb69c;
+    color: #5eb69c;
+}
+
+.search{
+    display: flex;
+    margin-top: 33px;
+    margin-right: 45px;
+    width: 170px;
+    height: 34px;
+    border-bottom: 2px solid #f4f4f4;
+}
+.search .iconfont{
+    margin-right: 8px;
+    font-size: 18px;
+    color: #ccc;
+    line-height: 34px;
+}
+.search input{
+    width: 0;
+    flex: 1;
+    border: none;
+    outline: none;
+}
+.search input::placeholder{
+    font-size: 16px;
+    color: #ccc;
+}
+
+.cart{
+    margin-top: 32px;
+    position: relative;
+}
+.cart .iconfont{
+    font-size: 30px;
+}
+.cart i{
+    position: absolute;
+    left: 15px;
+    padding: 0 6px;
+    background-color: #e26237;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #fffefe;
+    line-height: 15px;
+}
+/* 底部 */
+.footer{
+    height: 580px;
+    background-color: #f5f5f5;
+}
+.service{
+    padding: 60px 0;
+    height: 178px;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.service ul{
+    display: flex;
+    justify-content: space-evenly;
+}
+.service li{
+    display: flex;
+    width: 190px;
+    height: 58px;
+}
+.service li h5{
+    margin-right: 20px;
+    width: 58px;
+    height: 58px;
+    background-image: url(../images/50-50.png);
+    background-size: 100% 100%;
+}
+.service li p{
+    font-size: 28px;
+    line-height: 58px;
+}
+.help{
+    height: 300px;
+    display: flex;
+    justify-content: space-between;
+    padding-top: 60px;
+}
+.help .left{
+    display: flex;
+}
+.help .left dl{
+    margin-right: 84px;
+}
+.help .left dl:last-child{
+    margin-right: 0;
+}
+.help .left dl dt{
+    font-size: 18px;
+   margin-bottom: 30px;
+}
+.help .left dl dd{
+    margin-bottom: 10px;
+}
+.help .left dl dd a{
+    color: #969696;
+}
+.help .left .iconfont{
+    color: #5eb69c;
+    margin-left: 3px;
+}
+
+.help .right ul{
+    display: flex;
+}
+.help .right ul img{
+    width: 120px;
+    height: 120px;
+    margin-bottom: 10px;
+}
+.help .right ul li:first-child{
+    margin-right: 55px;
+}
+.help .right ul li p{
+    color: #969696;
+    text-align: center;
+}
+
+.copyright{
+    text-align: center;
+}
+.copyright p{
+    margin-bottom: 10px;
+    color: #A1A1A1;
+}
+.copyright a{
+    color: #A1A1A1;
+    margin: 0 10px;
+}

@@ -1,0 +1,352 @@
+/*banner*/
+.banner{
+    height: 500px;
+    background-color: #f5f5f5;
+}
+.banner .wrapper{
+    position: relative;
+    height: 500px;
+    background-color: pink;
+    overflow: hidden;
+}
+.banner .wrapper .pic{
+    display: flex;
+}
+.banner .wrapper .pic img{
+    height: 500px;
+}
+/*侧导航*/
+.banner .wrapper .subnav{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 500px;
+    background-color: rgba(0, 0, 0, 0.56);
+}
+.banner .subnav li{
+    display: flex;
+    justify-content: space-between;
+    height: 50px;
+    line-height: 50px;
+    padding-left: 30px;
+    padding-right: 12px;
+    color: #fff;
+    text-align: center;
+    cursor: pointer;
+}
+.banner .subnav li a{
+    margin-right: 5px;
+    font-size: 14px;
+    color: #fff;
+}
+.banner .subnav .classify{
+    margin-right: 14px;
+    font-size: 16px;
+}
+.banner .subnav li:hover{
+    background-color: #ECAA1E;
+}
+/*指示器*/
+.banner .wrapper ol{
+    position: absolute;
+    bottom: 17px;
+    right: 16px;
+    display: flex;
+}
+.banner .wrapper ol li{
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    margin-left: 10px;
+    cursor: pointer;
+}
+.banner ol i{
+        display: block;
+        width: 14px;
+        height: 14px;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.5);
+        margin: 4px auto;
+}
+.banner ol .active{
+    background-color: rgba(255, 255, 255, 0.5);
+}
+.banner ol .active i{
+    color: #fff;
+}
+/*新鲜好物*/
+.title{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    margin-bottom: 30px;
+    height: 42px;
+}
+.title .left{
+    display: flex;
+}
+.title .left h3{
+    margin-right: 35px;
+    font-size: 30px;
+    align-self: flex-end;
+}
+.title .left p{
+    align-self: flex-end;
+    color: #A1A1A1;
+}
+.title .right .more{
+    line-height: 42px;
+    color: #A1A1A1;
+}
+.content ul{
+    display: flex;
+    justify-content: space-between;
+}
+.content ul li{
+    width: 304px;
+    height: 404px;
+    background-color:#eef9f4;
+}
+.content li .tex{
+    text-align: center;
+}
+.content li h4{
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+.content li p{
+    font-size: 18px;
+    color: #aa2113;
+}
+.content li p span{
+    margin-left: 3px;
+    font-size: 22px;
+}
+/*好物推荐*/
+.recommend ul li{
+    background-color: #fff;
+}
+.recommend li p{
+    color: #A1A1A1;
+}
+/*热门品牌*/
+.brand{
+    margin-top: 60px;
+    height: 468px;
+    background-color: #f5f5f5;
+}
+.brand .wrapper{
+    overflow: hidden;
+    height: 468px;
+}
+.brand .title{
+    position: relative;
+    margin-bottom: 40px;
+}
+.brand .button{
+    position: absolute;
+    right: 0;
+    bottom: -25px;
+    display: flex;
+}
+.brand .button a{
+    width: 20px;
+    height: 20px;
+    line-height: 20px;
+    text-align: center;
+    margin-left: 12px;
+    color: #fff;
+}
+.brand .button .prev{
+    background-color: #ddd;
+}
+.brand .button .next{
+    background-color: #00be9a;
+}
+.brand .content li{
+    width: 244px;
+    height: 306px;
+}
+.brand .content li img{
+    width: 244px;
+    height: 306px;
+}
+/*生鲜*/
+.fresh .title{
+    margin-top: 60px;
+    margin-bottom: 20px;
+}
+.title .right{
+    display: flex;
+}
+.title .right ul{
+    display: flex;
+    margin-right: 58px;
+    margin-top: 10px;
+}
+.title .right ul a{
+    display: block;
+    margin-left: 6px;
+    height: 20px;
+    line-height: 20px;
+    text-align: center;
+    padding: 0 7px;
+}
+.title .right ul .active{
+    background-color: #00be9a;
+    color: #fff;
+}
+/*分类*/
+.fenlei{
+    display: flex;
+    justify-content: space-between;
+}
+.fenlei .left{
+    width: 248px;
+    height: 610px;
+}
+.fenlei .left img{
+    width: 248px;
+    height: 610px;
+}
+.fenlei .right{
+    width: 968px;
+    height: 610px;
+}
+.fenlei .right ul{
+    display: flex;
+    flex-wrap: wrap;
+}
+.fenlei .right li{
+    position: relative;
+    padding: 10px 21px 0;
+    width: 242px;
+    height: 305px;
+    border: 2px solid #fff;
+    overflow: hidden;
+}
+.fenlei .right li img{
+    width: 200px;
+    height: 180px;
+}
+.fenlei .right li .info{
+    margin-top: 14px;
+    margin-bottom: 5px;
+    height: 60px;
+    line-height: 19px;
+}
+.fenlei .right .price{
+    color: #af2f22;
+}
+.fenlei .right .price span{
+    margin-left: 5px;
+    font-size: 22px;
+}
+.fenlei .right .cover{
+    padding-top: 15px;
+    position: absolute;
+    left: 0;
+    bottom: -86px;
+    width: 242px;
+    height: 84px;
+    background-color:#00be9a;
+    text-align: center;
+    color: #fff;
+    transition: all 0.5s;
+}
+.fenlei .cover p:first-child{
+    font-size: 18px;
+}
+.fenlei .cover p:nth-child(2){
+    margin: 3px auto 6px;
+    width: 120px;
+    height: 1px;
+    background-color:rgba(255, 255, 255, 0.1);
+}
+.fenlei .cover p:nth-child(3){
+    font-size: 13px;
+}
+.fenlei .cover p:nth-child(3) span{
+    font-size: 14px;
+}
+.fenlei .right li:hover .cover{
+    bottom: 0;
+}
+.fenlei .right li:hover{
+    border-color: #00be9a;
+}
+/*专题    */
+.topic{
+    margin-bottom: 40px;
+}
+.topic .title{
+    margin-top: 100px;
+}
+.topic-bd ul{
+    display: flex;
+    justify-content: space-between;
+}
+.topic-bd ul li{
+    width: 405px;
+    height: 355px;
+}
+.topic-bd ul li .pic img{
+    width: 405px;
+    height: 288px;
+}
+.topic-bd .info{
+    display: flex;
+    justify-content: space-between;
+    width: 405px;
+    height: 67px;
+    font-size: 14px;
+    color: #666;
+    padding: 0 15px;
+    align-items: center;
+}
+.topic-bd .info .left{
+    display: flex;
+}
+.topic-bd .info .left p{
+    margin-right: 20px;
+}
+.topic-bd .info .left p:first-child i{
+    color: #aa2113;
+}
+.topic-bd .pic{
+    position: relative;
+}
+.topic-bd .cover{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 405px;
+    height: 90px;
+    padding: 0 15px;
+    background-image: linear-gradient(180deg,rgba(137, 137, 137, 0.0) 0%, rgba(0, 0, 0, 0.9) 100%);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.topic-bd .cover .left{
+    color: #fff;
+}
+.topic-bd .cover .left h4{
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+.topic-bd .cover .right{
+    display: flex;
+    padding: 0 7px;
+    height: 25px;
+    background-color: #fff;
+    color: #aa2113;
+    font-size: 15px;
+    align-items: flex-end;  /* 添加这行实现下对齐 */
+}
+.topic-bd .cover .right p{
+    font-size: 18px;
+    margin: 0;  /* 重置p标签的默认margin */
+}
